@@ -1,0 +1,18 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+*.py[cod]
+backend/data/
+backend/scandigit_cnn.pt
+
+# Node / Vite
+web/node_modules/
+web/dist/
+web/.vite/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
